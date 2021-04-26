@@ -18,21 +18,13 @@ or
 The game must contain the following general features
 1. The player must move their character around the screen to achieve health/score.
 2. An enemy/enemies will also be moving around the screen to prevent the player from achieving health/score.
+all areas of the screen
 2. As the player proceeds gaining items laid around the screen will add onto the score/health/time of the player.
 3. As the player proceeds time/health/score shall be lowered until they are to pickup boosts.
 4. A compulsory asset must be a graphical setting or a background.
 5. The game should prevent the player from hitting other items that shall lower their score as walls/enemies.
 6. An additional aspect of your own choice should be added to the game.
 7. If in pairs or groups each individual must add their own stage.
-
-#  Extra Features
-By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
-1. Player or other Sprite moves in all directions.
-2. Sprites with a single animation
-3. Sprites with one animation for each of 4 directions.
-4. Sprites with unlimited animations.
-5. Firing projectiles or spawning enemies.
-6. Spawning animated enemies.     
 
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
