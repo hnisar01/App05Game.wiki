@@ -16,12 +16,11 @@ or
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
 The game must contain the following general features
-1. The player must move their character around the screen to achieve health/score.
-2. An enemy/enemies will also be moving around the screen to prevent the player from achieving health/score.
-all areas of the screen
-2. As the player proceeds gaining items laid around the screen will add onto the score/health/time of the player.
-3. As the player proceeds time/health/score shall be lowered until they are to pickup boosts.
-4. A compulsory asset must be a graphical setting or a background.
+1. The player must move their character around the screen up/down/left/right dodging the enemy
+2. An enemy will move around the screen same as the character and will try to eliminate the player by getting in their way
+2. As the player proceeds coins will be laid around the setting to boost the players score.
+3. As the player proceeds time/health/score shall be decreased if the player moves around too much or does not collect any coins
+4. A compulsory asset must be a graphical setting or a background
 5. The game should prevent the player from hitting other items that shall lower their score as walls/enemies.
 6. An additional aspect of your own choice should be added to the game.
 7. If in pairs or groups each individual must add their own stage.
