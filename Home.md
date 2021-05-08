@@ -60,7 +60,7 @@ Winning the Game.
 ![App05 Screenshots](https://github.com/hnisar01/App05Game/blob/master/Images/Won%20Game.JPG)
 
 Losing the Game.
-![App05 Screenshots](https://github.com/hnisar01/App05Game/blob/master/Images/App05%20use%20case%20.png)
+![App05 Screenshots](https://github.com/hnisar01/App05Game/blob/master/Images/Lose%20Game.JPG)
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
