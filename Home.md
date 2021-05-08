@@ -31,10 +31,15 @@ The majority of the marks > 70% are for a simple working game.
 ![App05 Use Case Diagram](https://github.com/hnisar01/App05Game/blob/master/Images/App05%20use%20case%20.png)
 # Use Case Descriptions (20 Marks)
 *Move Player - The Player will be able to move the character up/down/left/right around the screen
+
 *Dodge Enemy - There will be an enemy NPC in the game that will try to hit the Player and the Players duty is to make sure they dodge the enemy
+
 *Pickup Coins - To ensure that the player gets a higher score there will be coins laid around the screen that will boost the players score.
+
 *Lose Game - The Player will lose the game by getting hit by the enemy NPC and not achieving the score needed.
+
 *Win Game - The Player will win the game by reaching the score needed to win the game by dodging the NPC and collecting the coins.
+
 *Restart Game - To Restart the game the player must escape the program and run it again
 # Game Class Diagram (20 marks)
 Controllers Class Diagram
