@@ -32,7 +32,8 @@ The majority of the marks > 70% are for a simple working game.
 # Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 # Game Class Diagram (20 marks)
-*This must be reverse engineered after coding is completed*
+![App05 Use Case Diagram](https://github.com/hnisar01/App05Game/blob/master/Images/App05%20use%20case%20.png)
+![App05 Use Case Diagram](https://github.com/hnisar01/App05Game/blob/master/Images/App05%20use%20case%20.png)
 # Game Testing
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
