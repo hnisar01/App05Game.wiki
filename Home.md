@@ -33,7 +33,7 @@ The majority of the marks > 70% are for a simple working game.
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 # Game Class Diagram (20 marks)
 ![App05 Use Case Diagram](https://github.com/hnisar01/App05Game/blob/master/Images/game%20class%20diagram.JPG)
-![App05 Use Case Diagram](https://github.com/hnisar01/App05Game/blob/master/Images/App05%20use%20case%20.png)
+![App05 Use Case Diagram](https://github.com/hnisar01/App05Game/blob/master/Images/models%20diagram.JPG)
 # Game Testing
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
