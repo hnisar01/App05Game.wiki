@@ -51,7 +51,7 @@ Models Class Diagram
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
 Start of the game.
-![App05 Use Case Diagram](https://github.com/hnisar01/App05Game/blob/master/Images/App05%20use%20case%20.png)
+![App05 Use Case Diagram](https://github.com/hnisar01/App05Game/blob/master/Images/Start%20Game.JPG)
 
 Middle of the Game. Reaching half the score needed to win.
 ![App05 Use Case Diagram](https://github.com/hnisar01/App05Game/blob/master/Images/App05%20use%20case%20.png)
