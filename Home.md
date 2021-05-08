@@ -57,7 +57,7 @@ Middle of the Game. Reaching half the score needed to win.
 ![App05 Screenshots](https://github.com/hnisar01/App05Game/blob/master/Images/Middle%20Game.JPG)
 
 Winning the Game.
-![App05 Screenshots(https://github.com/hnisar01/App05Game/blob/master/Images/App05%20use%20case%20.png)
+![App05 Screenshots](https://github.com/hnisar01/App05Game/blob/master/Images/Middle%20Game.JPG)
 
 Losing the Game.
 ![App05 Screenshots](https://github.com/hnisar01/App05Game/blob/master/Images/App05%20use%20case%20.png)
